@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cours Complet Python</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        
+        header {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 2rem;
+            text-align: center;
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .subtitle {
+            color: #7f8c8d;
+            font-size: 1.2rem;
+        }
+        
+        .content-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 20px;
+            margin-bottom: 2rem;
+        }
+        
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .card h2 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-size: 1.4rem;
+        }
+        
+        .code-block {
+            background: #2c3e50;
+            color: #ecf0f1;
+            padding: 1rem;
+            border-radius: 5px;
+            margin: 1rem 0;
+            overflow-x: auto;
+            font-family: 'Courier New', monospace;
+        }
+        
+        .tip {
+            background: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .warning {
+            background: #f8d7da;
+            border-left: 4px solid #dc3545;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .example {
+            background: #d1ecf1;
+            border-left: 4px solid #17a2b8;
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 0 5px 5px 0;
+        }
+        
+        .keyword {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        
+        .comment {
+            color: #95a5a6;
+            font-style: italic;
+        }
+        
+        .string {
+            color: #2ecc71;
+        }
+        
+        .function {
+            color: #9b59b6;
+        }
+        
+        nav {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 1rem;
+            border-radius: 10px;
+            margin-bottom: 2rem;
+        }
+        
+        nav ul {
+            list-style: none;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        nav a {
+            text-decoration: none;
+            color: #3498db;
+            padding: 0.5rem 1rem;
+            border: 2px solid #3498db;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+        }
+        
+        nav a:hover {
+            background: #3498db;
+            color: white;
+        }
+        
+        footer {
+            text-align: center;
+            color: white;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🐍 Cours Complet Python</h1>
+            <p class="subtitle">De débutant à expert - Tous les concepts avec exemples pratiques</p>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="#basics">Bases</a></li>
+                <li><a href="#variables">Variables</a></li>
+                <li><a href="#strings">Strings</a></li>
+                <li><a href="#numbers">Nombres</a></li>
+                <li><a href="#control">Structures de contrôle</a></li>
+                <li><a href="#loops">Boucles</a></li>
+                <li><a href="#functions">Fonctions</a></li>
+                <li><a href="#data-structures">Structures de données</a></li>
+                <li><a href="#advanced">Avancé</a></li>
+            </ul>
+        </nav>
+
+        <div class="content-grid">
+            
+            <!-- Section Bases -->
+            <div class="card" id="basics">
+                <h2>🚀 Les Bases de Python</h2>
+                
+                <h3>Premier programme</h3>
+                <div class="code-block">
+                    <span class="function">print</span>(<span class="string">"Hello, World! 🎉"</span>)<br>
+                    <span class="comment"># Output: Hello, World! 🎉</span>
+                </div>
+
+                <h3>Commentaires</h3>
+                <div class="code-block">
+                    <span class="comment"># Commentaire sur une ligne</span><br><br>
+                    
+                    <span class="comment">"""<br>
+                    Commentaire sur<br>
+                    plusieurs lignes<br>
+                    """</span><br><br>
+                    
+                    <span class="comment">'''<br>
+                    Autre syntaxe<br>
+                    pour commentaires multiples<br>
+                    '''</span>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Astuce:</strong> Utilisez les commentaires pour documenter votre code et expliquer la logique complexe.
+                </div>
+            </div>
+
+            <!-- Section Variables -->
+            <div class="card" id="variables">
+                <h2>📊 Variables et Types</h2>
+                
+                <h3>Déclaration de variables</h3>
+                <div class="code-block">
+                    <span class="comment"># Python est dynamiquement typé</span><br>
+                    nom = <span class="string">"Alice"</span>           <span class="comment"># str</span><br>
+                    age = 25                 <span class="comment"># int</span><br>
+                    taille = 1.75            <span class="comment"># float</span><br>
+                    est_etudiant = <span class="keyword">True</span>      <span class="comment"># bool</span><br>
+                    vide = <span class="keyword">None</span>             <span class="comment"># NoneType</span><br><br>
+                    
+                    <span class="comment"># Affichage avec f-strings (Python 3.6+)</span><br>
+                    <span class="function">print</span>(<span class="string">f"Nom: {nom}, Age: {age}, Taille: {taille}"</span>)
+                </div>
+
+                <h3>Conversion de types</h3>
+                <div class="code-block">
+                    nombre_texte = <span class="string">"123"</span><br>
+                    nombre = <span class="function">int</span>(nombre_texte)      <span class="comment"># 123</span><br>
+                    decimal = <span class="function">float</span>(nombre_texte)    <span class="comment"># 123.0</span><br>
+                    texte = <span class="function">str</span>(nombre)            <span class="comment"># "123"</span><br>
+                    booleen = <span class="function">bool</span>(nombre)          <span class="comment"># True</span>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ Piège:</strong> La conversion peut échouer!<br>
+                    <span class="function">int</span>(<span class="string">"abc"</span>) <span class="comment"># ❌ ValueError</span>
+                </div>
+            </div>
+
+            <!-- Section Strings -->
+            <div class="card" id="strings">
+                <h2>🔤 Manipulation des Strings</h2>
+                
+                <h3>Fonctions principales</h3>
+                <div class="code-block">
+                    texte = <span class="string">"  Hello Python World!  "</span><br><br>
+                    
+                    <span class="comment"># Méthodes courantes</span><br>
+                    <span class="function">print</span>(texte.<span class="function">strip</span>())        <span class="comment"># "Hello Python World!"</span><br>
+                    <span class="function">print</span>(texte.<span class="function">upper</span>())        <span class="comment"># "  HELLO PYTHON WORLD!  "</span><br>
+                    <span class="function">print</span>(texte.<span class="function">lower</span>())        <span class="comment"># "  hello python world!  "</span><br>
+                    <span class="function">print</span>(texte.<span class="function">title</span>())        <span class="comment"># "  Hello Python World!  "</span><br>
+                    <span class="function">print</span>(<span class="function">len</span>(texte))           <span class="comment"># 22</span><br>
+                    <span class="function">print</span>(texte.<span class="function">find</span>(<span class="string">"Python"</span>)) <span class="comment"># 9</span><br>
+                    <span class="function">print</span>(texte.<span class="function">replace</span>(<span class="string">"Hello"</span>, <span class="string">"Hi"</span>))<br>
+                    <span class="function">print</span>(texte.<span class="function">split</span>())         <span class="comment"># ['Hello', 'Python', 'World!']</span>
+                </div>
+
+                <h3>Formattage des strings</h3>
+                <div class="code-block">
+                    nom = <span class="string">"Alice"</span><br>
+                    age = 25<br>
+                    salaire = 35000.50<br><br>
+                    
+                    <span class="comment"># f-strings (recommandé)</span><br>
+                    message = <span class="string">f"Nom: {nom}, Age: {age}, Salaire: {salaire:,.2f}€"</span><br>
+                    <span class="function">print</span>(message)  <span class="comment"># Nom: Alice, Age: 25, Salaire: 35,000.50€</span><br><br>
+                    
+                    <span class="comment"># format()</span><br>
+                    message = <span class="string">"Nom: {}, Age: {}, Salaire: {:.2f}€"</span>.<span class="function">format</span>(nom, age, salaire)<br><br>
+                    
+                    <span class="comment"># % (ancienne méthode)</span><br>
+                    message = <span class="string">"Nom: %s, Age: %d, Salaire: %.2f€"</span> % (nom, age, salaire)
+                </div>
+
+                <div class="example">
+                    <strong>🧪 Exemple pratique:</strong><br>
+                    <span class="function">print</span>(<span class="string">f"2 + 2 = {2+2}"</span>)  <span class="comment"># Les expressions dans f-strings sont évaluées!</span>
+                </div>
+            </div>
+
+            <!-- Section Nombres -->
+            <div class="card" id="numbers">
+                <h2>🔢 Nombres et Opérations</h2>
+                
+                <h3>Types numériques</h3>
+                <div class="code-block">
+                    entier = 42           <span class="comment"># int</span><br>
+                    decimal = 3.14        <span class="comment"># float</span><br>
+                    complexe = 2 + 3j     <span class="comment"># complex</span><br>
+                    grand_nombre = 1_000_000  <span class="comment"># 1000000 (Python 3.6+)</span>
+                </div>
+
+                <h3>Opérations arithmétiques</h3>
+                <div class="code-block">
+                    a, b = 10, 3<br><br>
+                    
+                    <span class="function">print</span>(a + b)    <span class="comment"># 13 - Addition</span><br>
+                    <span class="function">print</span>(a - b)    <span class="comment"># 7 - Soustraction</span><br>
+                    <span class="function">print</span>(a * b)    <span class="comment"># 30 - Multiplication</span><br>
+                    <span class="function">print</span>(a / b)    <span class="comment"># 3.333... - Division</span><br>
+                    <span class="function">print</span>(a // b)   <span class="comment"># 3 - Division entière</span><br>
+                    <span class="function">print</span>(a % b)    <span class="comment"># 1 - Modulo</span><br>
+                    <span class="function">print</span>(a ** b)   <span class="comment"># 1000 - Exponentiation</span><br>
+                    <span class="function">print</span>(<span class="function">abs</span>(-5))  <span class="comment"># 5 - Valeur absolue</span><br>
+                    <span class="function">print</span>(<span class="function">round</span>(3.14159, 2))  <span class="comment"># 3.14 - Arrondi</span>
+                </div>
+
+                <h3>Module math</h3>
+                <div class="code-block">
+                    <span class="keyword">import</span> math<br><br>
+                    
+                    <span class="function">print</span>(math.sqrt(16))      <span class="comment"># 4.0 - Racine carrée</span><br>
+                    <span class="function">print</span>(math.pow(2, 3))     <span class="comment"># 8.0 - Puissance</span><br>
+                    <span class="function">print</span>(math.pi)           <span class="comment"># 3.141592653589793</span><br>
+                    <span class="function">print</span>(math.floor(3.7))    <span class="comment"># 3 - Partie entière inférieure</span><br>
+                    <span class="function">print</span>(math.ceil(3.2))     <span class="comment"># 4 - Partie entière supérieure</span>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Astuce:</strong> Utilisez <code>_</code> dans les grands nombres pour meilleure lisibilité: <code>1_000_000</code>
+                </div>
+            </div>
+
+            <!-- Section Structures de contrôle -->
+            <div class="card" id="control">
+                <h2>🎮 Structures de Contrôle</h2>
+                
+                <h3>if, elif, else</h3>
+                <div class="code-block">
+                    age = 20<br>
+                    <span class="keyword">if</span> age < 18:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Mineur"</span>)<br>
+                    <span class="keyword">elif</span> 18 <= age < 65:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Adulte"</span>)<br>
+                    <span class="keyword">else</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Senior"</span>)<br><br>
+                    
+                    <span class="comment"># Condition ternaire</span><br>
+                    statut = <span class="string">"Majeur"</span> <span class="keyword">if</span> age >= 18 <span class="keyword">else</span> <span class="string">"Mineur"</span>
+                </div>
+
+                <h3>Opérateurs de comparaison</h3>
+                <div class="code-block">
+                    a, b = 10, 20<br><br>
+                    
+                    <span class="function">print</span>(a == b)   <span class="comment"># False - Égalité</span><br>
+                    <span class="function">print</span>(a != b)   <span class="comment"># True - Inégalité</span><br>
+                    <span class="function">print</span>(a < b)    <span class="comment"># True - Inférieur</span><br>
+                    <span class="function">print</span>(a > b)    <span class="comment"># False - Supérieur</span><br>
+                    <span class="function">print</span>(a <= b)   <span class="comment"># True - Inférieur ou égal</span><br>
+                    <span class="function">print</span>(a >= b)   <span class="comment"># False - Supérieur ou égal</span>
+                </div>
+
+                <h3>Opérateurs logiques</h3>
+                <div class="code-block">
+                    age = 25<br>
+                    permis = <span class="keyword">True</span><br>
+                    experience = <span class="keyword">False</span><br><br>
+                    
+                    <span class="keyword">if</span> age >= 18 <span class="keyword">and</span> permis:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Peut conduire"</span>)<br><br>
+                    
+                    <span class="keyword">if</span> age < 18 <span class="keyword">or</span> experience:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Conditions spéciales"</span>)<br><br>
+                    
+                    <span class="keyword">if</span> <span class="keyword">not</span> experience:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Débutant"</span>)
+                </div>
+
+                <h3>Match-Case (Python 3.10+) - Équivalent switch</h3>
+                <div class="code-block">
+                    jour = <span class="string">"Lundi"</span><br><br>
+                    
+                    <span class="keyword">match</span> jour:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">case</span> <span class="string">"Lundi"</span> | <span class="string">"Mardi"</span> | <span class="string">"Mercredi"</span> | <span class="string">"Jeudi"</span> | <span class="string">"Vendredi"</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Jour de travail"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">case</span> <span class="string">"Samedi"</span> | <span class="string">"Dimanche"</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Weekend!"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">case</span> _:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Jour non reconnu"</span>)
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ Piège:</strong> En Python, il n'y a pas de <code>switch</code> classique avant Python 3.10. Utilisez <code>if-elif-else</code> ou <code>match-case</code> (3.10+).
+                </div>
+            </div>
+
+            <!-- Section Boucles -->
+            <div class="card" id="loops">
+                <h2>🔄 Boucles</h2>
+                
+                <h3>Boucle for</h3>
+                <div class="code-block">
+                    <span class="comment"># Boucle simple</span><br>
+                    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(5):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(i)  <span class="comment"># 0, 1, 2, 3, 4</span><br><br>
+                    
+                    <span class="comment"># range avec début, fin, pas</span><br>
+                    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(1, 10, 2):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(i)  <span class="comment"># 1, 3, 5, 7, 9</span><br><br>
+                    
+                    <span class="comment"># Parcours de liste</span><br>
+                    fruits = [<span class="string">"pomme"</span>, <span class="string">"banane"</span>, <span class="string">"orange"</span>]<br>
+                    <span class="keyword">for</span> fruit <span class="keyword">in</span> fruits:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(fruit)<br><br>
+                    
+                    <span class="comment"># avec enumerate pour avoir l'index</span><br>
+                    <span class="keyword">for</span> index, fruit <span class="keyword">in</span> <span class="function">enumerate</span>(fruits):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"Index {index}: {fruit}"</span>)
+                </div>
+
+                <h3>Boucle while</h3>
+                <div class="code-block">
+                    compteur = 0<br>
+                    <span class="keyword">while</span> compteur < 5:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(compteur)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;compteur += 1  <span class="comment"># IMPORTANT: éviter les boucles infinies!</span>
+                </div>
+
+                <h3>Break, Continue, Else</h3>
+                <div class="code-block">
+                    <span class="comment"># break - sort de la boucle</span><br>
+                    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(10):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">if</span> i == 5:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">break</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(i)  <span class="comment"># 0, 1, 2, 3, 4</span><br><br>
+                    
+                    <span class="comment"># continue - passe à l'itération suivante</span><br>
+                    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(5):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">if</span> i == 2:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">continue</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(i)  <span class="comment"># 0, 1, 3, 4</span><br><br>
+                    
+                    <span class="comment"># else avec boucles - exécuté si pas de break</span><br>
+                    <span class="keyword">for</span> i <span class="keyword">in</span> <span class="function">range</span>(3):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(i)<br>
+                    <span class="keyword">else</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Boucle terminée sans break"</span>)
+                </div>
+
+                <h3>Différence i++ vs ++i</h3>
+                <div class="code-block">
+                    <span class="comment"># En Python, il n'y a PAS d'opérateur ++ ou --</span><br>
+                    i = 5<br>
+                    i += 1  <span class="comment"># équivalent à i++ -> i = 6</span><br>
+                    i -= 1  <span class="comment"># équivalent à i-- -> i = 5</span><br><br>
+                    
+                    <span class="comment"># ❌ Ceci ne fonctionne PAS en Python:</span><br>
+                    <span class="comment"># i++</span><br>
+                    <span class="comment"># ++i</span>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Astuce:</strong> Utilisez <code>while True:</code> avec <code>break</code> pour simuler un do-while.
+                </div>
+            </div>
+
+            <!-- Section Input/Output -->
+            <div class="card">
+                <h2>📥 Input / Output</h2>
+                
+                <h3>Saisie utilisateur</h3>
+                <div class="code-block">
+                    <span class="comment"># input() retourne toujours un string</span><br>
+                    nom = <span class="function">input</span>(<span class="string">"Entrez votre nom: "</span>)<br>
+                    age = <span class="function">input</span>(<span class="string">"Entrez votre age: "</span>)<br><br>
+                    
+                    <span class="comment"># Conversion nécessaire pour les nombres</span><br>
+                    age = <span class="function">int</span>(age)  <span class="comment"># ou float(age)</span><br><br>
+                    
+                    <span class="function">print</span>(<span class="string">f"Bonjour {nom}, vous avez {age} ans!"</span>)
+                </div>
+
+                <h3>Gestion sécurisée des inputs</h3>
+                <div class="code-block">
+                    <span class="keyword">while</span> <span class="keyword">True</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">try</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nombre = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"Entrez un nombre: "</span>))<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">break</span><br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">except</span> ValueError:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Erreur: Veuillez entrer un nombre valide!"</span>)
+                </div>
+
+                <h3>Formatage avancé avec f-strings</h3>
+                <div class="code-block">
+                    nom = <span class="string">"Alice"</span><br>
+                    age = 25<br>
+                    salaire = 35000.50<br><br>
+                    
+                    <span class="function">print</span>(<span class="string">f"Nom: {nom:10} | Age: {age:3d} | Salaire: {salaire:10,.2f}€"</span>)<br>
+                    <span class="comment"># Nom: Alice      | Age:  25 | Salaire: 35,000.50€</span><br><br>
+                    
+                    <span class="function">print</span>(<span class="string">f"Nombre: {42:05d}"</span>)    <span class="comment"># Nombre: 00042</span><br>
+                    <span class="function">print</span>(<span class="string">f"Pourcentage: {0.75:.1%}"</span>) <span class="comment"># Pourcentage: 75.0%</span><br>
+                    <span class="function">print</span>(<span class="string">f"Hexadécimal: {255:#x}"</span>)  <span class="comment"># Hexadécimal: 0xff</span>
+                </div>
+
+                <div class="example">
+                    <strong>🧪 Exemple pratique:</strong><br>
+                    <span class="function">print</span>(<span class="string">f"Résultat: {10 + 5 = }"</span>)  <span class="comment"># Python 3.8+: Résultat: 10 + 5 = 15</span>
+                </div>
+            </div>
+
+            <!-- Section Fonctions -->
+            <div class="card" id="functions">
+                <h2>⚙️ Fonctions</h2>
+                
+                <h3>Définition de base</h3>
+                <div class="code-block">
+                    <span class="keyword">def</span> <span class="function">dire_bonjour</span>():<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Bonjour!"</span>)<br><br>
+                    
+                    <span class="keyword">def</span> <span class="function">addition</span>(a, b):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> a + b<br><br>
+                    
+                    <span class="comment"># Appel</span><br>
+                    <span class="function">dire_bonjour</span>()<br>
+                    resultat = <span class="function">addition</span>(5, 3)<br>
+                    <span class="function">print</span>(resultat)  <span class="comment"># 8</span>
+                </div>
+
+                <h3>Paramètres avec valeurs par défaut</h3>
+                <div class="code-block">
+                    <span class="keyword">def</span> <span class="function">saluer</span>(nom, message=<span class="string">"Bonjour"</span>):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"{message} {nom}!"</span>)<br><br>
+                    
+                    <span class="function">saluer</span>(<span class="string">"Alice"</span>)              <span class="comment"># Bonjour Alice!</span><br>
+                    <span class="function">saluer</span>(<span class="string">"Bob"</span>, <span class="string">"Salut"</span>)        <span class="comment"># Salut Bob!</span><br>
+                    <span class="function">saluer</span>(message=<span class="string">"Hello"</span>, nom=<span class="string">"Charlie"</span>)  <span class="comment"># Hello Charlie!</span>
+                </div>
+
+                <h3>*args et **kwargs</h3>
+                <div class="code-block">
+                    <span class="comment"># *args pour nombre variable d'arguments positionnels</span><br>
+                    <span class="keyword">def</span> <span class="function">somme</span>(*args):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">return</span> <span class="function">sum</span>(args)<br><br>
+                    
+                    <span class="function">print</span>(<span class="function">somme</span>(1, 2, 3, 4, 5))  <span class="comment"># 15</span><br><br>
+                    
+                    <span class="comment"># **kwargs pour arguments nommés</span><br>
+                    <span class="keyword">def</span> <span class="function">afficher_info</span>(**kwargs):<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">for</span> cle, valeur <span class="keyword">in</span> kwargs.<span class="function">items</span>():<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"{cle}: {valeur}"</span>)<br><br>
+                    
+                    <span class="function">afficher_info</span>(nom=<span class="string">"Alice"</span>, age=25, ville=<span class="string">"Paris"</span>)
+                </div>
+
+                <h3>Fonctions lambda</h3>
+                <div class="code-block">
+                    <span class="comment"># Fonctions anonymes</span><br>
+                    carre = <span class="keyword">lambda</span> x: x ** 2<br>
+                    <span class="function">print</span>(<span class="function">carre</span>(5))  <span class="comment"># 25</span><br><br>
+                    
+                    <span class="comment"># Utilisation avec map, filter</span><br>
+                    nombres = [1, 2, 3, 4, 5]<br>
+                    carres = <span class="function">list</span>(<span class="function">map</span>(<span class="keyword">lambda</span> x: x**2, nombres))<br>
+                    pairs = <span class="function">list</span>(<span class="function">filter</span>(<span class="keyword">lambda</span> x: x % 2 == 0, nombres))<br>
+                    <span class="function">print</span>(carres)  <span class="comment"># [1, 4, 9, 16, 25]</span><br>
+                    <span class="function">print</span>(pairs)   <span class="comment"># [2, 4]</span>
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Bonne pratique:</strong> Utilisez des noms de fonctions explicites et suivez la convention snake_case.
+                </div>
+            </div>
+
+            <!-- Section Structures de données -->
+            <div class="card" id="data-structures">
+                <h2>🏗️ Structures de Données</h2>
+                
+                <h3>Listes - Mutables</h3>
+                <div class="code-block">
+                    ma_liste = [1, 2, 3, <span class="string">"hello"</span>, 3.14]<br><br>
+                    
+                    <span class="comment"># Méthodes principales</span><br>
+                    ma_liste.<span class="function">append</span>(4)           <span class="comment"># [1, 2, 3, "hello", 3.14, 4]</span><br>
+                    ma_liste.<span class="function">insert</span>(1, <span class="string">"new"</span>)    <span class="comment"># [1, "new", 2, 3, "hello", 3.14, 4]</span><br>
+                    ma_liste.<span class="function">remove</span>(<span class="string">"hello"</span>)   <span class="comment"># [1, "new", 2, 3, 3.14, 4]</span><br>
+                    dernier = ma_liste.<span class="function">pop</span>()       <span class="comment"># 4, liste: [1, "new", 2, 3, 3.14]</span><br>
+                    ma_liste.<span class="function">sort</span>()             <span class="comment"># ❌ Error: types mélangés</span><br><br>
+                    
+                    nombres = [3, 1, 4, 1, 5, 9]<br>
+                    nombres.<span class="function">sort</span>()              <span class="comment"># [1, 1, 3, 4, 5, 9]</span><br>
+                    nombres.<span class="function">reverse</span>()           <span class="comment"># [9, 5, 4, 3, 1, 1]</span>
+                </div>
+
+                <h3>Tuples - Immuables</h3>
+                <div class="code-block">
+                    mon_tuple = (1, 2, 3, <span class="string">"a"</span>, <span class="string">"b"</span>)<br>
+                    vide = ()<br>
+                    singleton = (1,)  <span class="comment"># ⚠️ Notez la virgule!</span><br><br>
+                    
+                    <span class="comment"># Accès</span><br>
+                    <span class="function">print</span>(mon_tuple[0])   <span class="comment"># 1</span><br>
+                    <span class="function">print</span>(mon_tuple[1:4]) <span class="comment"># (2, 3, "a")</span><br><br>
+                    
+                    <span class="comment"># ❌ Impossible: mon_tuple[0] = 10</span>
+                </div>
+
+                <h3>Dictionnaires - Clé/Valeur</h3>
+                <div class="code-block">
+                    personne = {<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"nom"</span>: <span class="string">"Alice"</span>,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"age"</span>: 25,<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="string">"ville"</span>: <span class="string">"Paris"</span><br>
+                    }<br><br>
+                    
+                    <span class="comment"># Accès</span><br>
+                    <span class="function">print</span>(personne[<span class="string">"nom"</span>])        <span class="comment"># Alice</span><br>
+                    <span class="function">print</span>(personne.<span class="function">get</span>(<span class="string">"age"</span>))    <span class="comment"># 25</span><br>
+                    <span class="function">print</span>(personne.<span class="function">get</span>(<span class="string">"salaire"</span>, <span class="string">"Inconnu"</span>))  <span class="comment"># Inconnu</span><br><br>
+                    
+                    <span class="comment"># Modification</span><br>
+                    personne[<span class="string">"age"</span>] = 26<br>
+                    personne[<span class="string">"profession"</span>] = <span class="string">"Ingénieur"</span><br><br>
+                    
+                    <span class="comment"># Parcours</span><br>
+                    <span class="keyword">for</span> cle, valeur <span class="keyword">in</span> personne.<span class="function">items</span>():<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"{cle}: {valeur}"</span>)
+                </div>
+
+                <h3>Sets - Éléments uniques</h3>
+                <div class="code-block">
+                    mon_set = {1, 2, 3, 3, 4, 4}  <span class="comment"># {1, 2, 3, 4}</span><br>
+                    vide = <span class="function">set</span>()  <span class="comment"># ❌ Pas {}</span><br><br>
+                    
+                    <span class="comment"># Opérations</span><br>
+                    set1 = {1, 2, 3}<br>
+                    set2 = {3, 4, 5}<br><br>
+                    
+                    <span class="function">print</span>(set1 | set2)  <span class="comment"># Union: {1, 2, 3, 4, 5}</span><br>
+                    <span class="function">print</span>(set1 & set2)  <span class="comment"># Intersection: {3}</span><br>
+                    <span class="function">print</span>(set1 - set2)  <span class="comment"># Différence: {1, 2}</span><br>
+                    <span class="function">print</span>(set1 ^ set2)  <span class="comment"># Différence symétrique: {1, 2, 4, 5}</span>
+                </div>
+
+                <div class="warning">
+                    <strong>⚠️ Piège:</strong> <code>{}</code> crée un dictionnaire vide, pas un set! Utilisez <code>set()</code>.
+                </div>
+            </div>
+
+            <!-- Section Avancée -->
+            <div class="card" id="advanced">
+                <h2>🚀 Concepts Avancés</h2>
+                
+                <h3>Compréhensions de listes</h3>
+                <div class="code-block">
+                    <span class="comment"># Syntaxe: [expression for item in iterable if condition]</span><br><br>
+                    
+                    carres = [x**2 <span class="keyword">for</span> x <span class="keyword">in</span> <span class="function">range</span>(10)]<br>
+                    <span class="function">print</span>(carres)  <span class="comment"># [0, 1, 4, 9, 16, 25, 36, 49, 64, 81]</span><br><br>
+                    
+                    pairs = [x <span class="keyword">for</span> x <span class="keyword">in</span> <span class="function">range</span>(20) <span class="keyword">if</span> x % 2 == 0]<br>
+                    <span class="function">print</span>(pairs)   <span class="comment"># [0, 2, 4, 6, 8, 10, 12, 14, 16, 18]</span><br><br>
+                    
+                    <span class="comment"># Compréhension de dictionnaire</span><br>
+                    carres_dict = {x: x**2 <span class="keyword">for</span> x <span class="keyword">in</span> <span class="function">range</span>(5)}<br>
+                    <span class="function">print</span>(carres_dict)  <span class="comment"># {0: 0, 1: 1, 2: 4, 3: 9, 4: 16}</span>
+                </div>
+
+                <h3>Gestion des erreurs</h3>
+                <div class="code-block">
+                    <span class="keyword">try</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;nombre = <span class="function">int</span>(<span class="function">input</span>(<span class="string">"Entrez un nombre: "</span>))<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;resultat = 10 / nombre<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"Résultat: {resultat}"</span>)<br>
+                    <span class="keyword">except</span> ValueError:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Erreur: Ce n'est pas un nombre valide!"</span>)<br>
+                    <span class="keyword">except</span> ZeroDivisionError:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Erreur: Division par zéro!"</span>)<br>
+                    <span class="keyword">except</span> Exception <span class="keyword">as</span> e:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">f"Erreur inattendue: {e}"</span>)<br>
+                    <span class="keyword">else</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Opération réussie!"</span>)<br>
+                    <span class="keyword">finally</span>:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(<span class="string">"Exécution terminée."</span>)
+                </div>
+
+                <h3>Dates et heures</h3>
+                <div class="code-block">
+                    <span class="keyword">from</span> datetime <span class="keyword">import</span> datetime, date, timedelta<br><br>
+                    
+                    <span class="comment"># Date actuelle</span><br>
+                    aujourdhui = date.<span class="function">today</span>()<br>
+                    <span class="function">print</span>(aujourdhui)           <span class="comment"># 2024-01-15</span><br>
+                    <span class="function">print</span>(aujourdhui.year)      <span class="comment"># 2024</span><br>
+                    <span class="function">print</span>(aujourdhui.strftime(<span class="string">"%A %d %B %Y"</span>))  <span class="comment"># Lundi 15 janvier 2024</span><br><br>
+                    
+                    <span class="comment"># Datetime actuel</span><br>
+                    maintenant = datetime.<span class="function">now</span>()<br>
+                    <span class="function">print</span>(maintenant)           <span class="comment"># 2024-01-15 14:30:45.123456</span><br><br>
+                    
+                    <span class="comment"># Calcul de dates</span><br>
+                    dans_une_semaine = aujourdhui + timedelta(days=7)<br>
+                    <span class="function">print</span>(dans_une_semaine)     <span class="comment"># 2024-01-22</span>
+                </div>
+
+                <h3>Manipulation de fichiers</h3>
+                <div class="code-block">
+                    <span class="comment"># Écriture</span><br>
+                    <span class="keyword">with</span> <span class="function">open</span>(<span class="string">"fichier.txt"</span>, <span class="string">"w"</span>) <span class="keyword">as</span> f:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;f.<span class="function">write</span>(<span class="string">"Ligne 1\n"</span>)<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;f.<span class="function">write</span>(<span class="string">"Ligne 2\n"</span>)<br><br>
+                    
+                    <span class="comment"># Lecture</span><br>
+                    <span class="keyword">with</span> <span class="function">open</span>(<span class="string">"fichier.txt"</span>, <span class="string">"r"</span>) <span class="keyword">as</span> f:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;contenu = f.<span class="function">read</span>()<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(contenu)<br><br>
+                    
+                    <span class="comment"># Lecture ligne par ligne</span><br>
+                    <span class="keyword">with</span> <span class="function">open</span>(<span class="string">"fichier.txt"</span>, <span class="string">"r"</span>) <span class="keyword">as</span> f:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;<span class="keyword">for</span> ligne <span class="keyword">in</span> f:<br>
+                    &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;<span class="function">print</span>(ligne.strip())
+                </div>
+
+                <div class="tip">
+                    <strong>💡 Astuce:</strong> Utilisez toujours <code>with open()</code> pour la gestion des fichiers - ça ferme automatiquement!
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>🎯 <strong>Pour maîtriser Python:</strong> Pratiquez quotidiennement, construisez des projets, et n'ayez pas peur de faire des erreurs!</p>
+            <p>📚 <em>La pratique est la clé de la maîtrise.</em></p>
+        </footer>
+    </div>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 20,
+                    behavior: 'smooth'
+                });
+            });
+        });
+
+        // Highlight current section in navigation
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('.card');
+            const navLinks = document.querySelectorAll('nav a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                if (scrollY >= sectionTop - 100) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                    link.style.background = '#3498db';
+                    link.style.color = 'white';
+                } else {
+                    link.style.background = '';
+                    link.style.color = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
